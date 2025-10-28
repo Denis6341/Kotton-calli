@@ -1,0 +1,129 @@
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<base id="__base" href="/" />
+	<script type="module">
+		// Dev: '/', Build/Preview: '/kooton-calli/'
+		document.getElementById('__base')?.setAttribute('href', import.meta.env.BASE_URL);
+	</script>
+	<link href="https://fonts.cdnfonts.com/css/maiandra-gd" rel="stylesheet"> <!--Link de fuente Maiandra GD-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Reddit+Sans:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet"> <!--Fuente Reddit Sans-->
+
+</head>
+
+<body>
+	<!--Header-->
+	<div id="header"></div>
+
+	<main>
+		<div class="title-container"><h1 class="contact--title d-flex justify-content-center align-items-center">CONTÁCTANOS</h1></div>
+		<!-- Formulario con Bootstrap-->
+		<div class="card-form-login mx-auto my-5 p-4">
+                <div class="signup-form my-4">
+                    <form id="form-signup">
+                        <div class="mb-3">
+                            <div class="row">
+                                <div class="col">
+                                    <label class="form-label" for="input--name">Nombre completo</label>
+                                    <input type="text" class="form-control" placeholder="Juan Pérez" aria-label="First name" id="input--name" title="Coloca tu nombre y apellido(s)" required>
+                                </div>
+                            </div>
+                        </div>
+				<div class="mb-3">
+                            <label for="input--email" class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control" placeholder="juanperez@email.com" id="input--email"
+                                aria-describedby="emailHelp" title="Coloca un correo válido poder contactarte" name="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="input--phone" class="form-label">Número de Teléfono</label>
+                            <input type="phone" class="form-control" placeholder="5512345678" id="input--phone"
+                                aria-describedby="PhoneHelp" title="Solo números y guiones" required>
+                        </div>
+				<div class="row">
+                                <div class="col">
+                                    <label class="form-label" for="">Asunto</label>
+                                    <input type="text" class="form-control" placeholder="Ej. Saludos" aria-label="First name" id="input--message">
+                                </div>
+                        </div>
+				<label class="mt-3" for="floatingTextarea">Comentarios</label>
+                        <div class="row form-floating">
+				  <div>
+					<textarea class="form-control" placeholder="¡Déjanos saber tu opinión!" id="floatingTextarea"></textarea>
+				  </div>
+                        </div>
+				<div class="text-center mt-3">
+                        	<button type="submit" class="btn-register">Enviar</button>
+				</div>
+                    </form>
+        
+                </div>
+            </div>	
+
+		<!-- Formulario manual
+		<h1 class="contact--title">CONTÁCTANOS</h1>
+		<form action="https://formspree.io/f/mgvlgqbb" method="POST">
+			<section class="contact--box">
+				<div class="contact--box--title">
+					<label for="input--name">Nombre completo</label>
+					<input id="input--name" class="contact--box--input" type="text" name="name" placeholder="Fulanito de Tal" requires minleght="5" >
+				</div>
+				<div class="contact--box--title">
+					<label for="input--email">Correo</label>
+					<input id="input--email" class="contact--box--input" type="email" name="email"
+						placeholder="fulanito@correo.com" title="Coloca un correo válido para que podamos contactarte" required>
+
+				</div>
+				<div class="contact--box--title">
+					<label for="input--phone">Teléfono</label>
+					<input id="input--phone" class="contact--box--input" type="tel" name="phone"
+						placeholder="777-111-888" pattern="[0-9\-]+" title="Solo números y guiones" required>
+
+				</div>
+				<div class="contact--box--title">
+					<label for="">Asunto</label>
+					<input id="input--message" class="contact--box--input" type="text" name="message"
+						placeholder="Ej. saludos"  title="Motivo de contacto" required>
+				</div>
+				<div class="contact--box--title">
+					<label for="">Comentarios</label>
+					<textarea id="input--message" class="contact--box--input" type="text" name="message"
+						placeholder="Me encantan los diseños de su ropa" pattern="[0-9\-]+" title="Deja tu comentario" required></textarea>
+				</div>
+
+				<div class="contact--div">
+					<button class="contact--div--button" type="submit">Enviar</button>
+				</div>
+			</section>
+		</form>-->
+
+		<section class="contact--bottom--box">
+			<img class="contact--logo" src="img/logo-dividido.png" alt="Logo de la marca">
+			<div class="contact--last--box">
+				<h2 class="contact--last--box--title">Kooton-Calli Co. Ltd.</h2>
+				<ul class="contact--last--box--items">
+					<li>Correo electrónico: hola@kootoncalli.com</li>
+					<li>Whatsapp: (+52) 55-5555-5555</li>
+					<li>Instagram: @KootonCalliMx</li>
+					<li>Facebook: /KootonCalli</li>
+					<li>Oficinas centrales: Ciudad de México, México.</li>
+				</ul>
+			</div>
+		</section>
+		
+	</main>
+
+	<!--Footer-->
+	<div id="footer"></div>
+	<!--El Script hace que Vite inyecte main.js-->
+	<script type="module" src="/src/js/main.js"></script>
+	<script type="module" src="/src/js/contact.js"></script>
+	<!--<script type="module" src="/src/js/contact.js"></script>--> <!--Por el momento lo conectare así-->
+
+</body>
+
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kóoton Calli</title>
+    <base id="__base" href="/" />
+    <script type="module">
+        // Dev: '/', Build/Preview: '/kooton-calli/'
+        document.getElementById('__base')?.setAttribute('href', import.meta.env.BASE_URL);
+    </script>
+    <link type="stylesheet" href="/src/css/home.css"> <!--Link to CSS home-->
+    <link rel="stylesheet" href="/src/css/main.css"> <!--Link to CSS main-->
+    <link href="https://fonts.cdnfonts.com/css/maiandra-gd" rel="stylesheet"> <!--Link de fuente Maiandra GD-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Reddit+Sans:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet"> <!--Fuente Reddit Sans-->
+        <!--<link rel="stylesheet" href="./src/css/global_variables.css">-->
+
+</head>
+
+<body>
+    <!--Header-->
+    <div id="header"></div>
+    <main class="body--container">
+
+        <!-- First Row: Carousel -->
+        <div id="carouselExampleFade" class="carousel slide carousel-fade ">
+            <div class="carousel-inner ">
+                <div class="carousel-item active">
+                    <img src="img/carousel/mexican-woman-categorie-1.webp" class="d-block w-100"
+                        alt="modelo mexicana usando una playera azul marino con estampado estilo mexicano, calaveras y colores llamativos.">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/carousel/mexican-man-categorie-2.webp" class="d-block w-100"
+                        alt="modelo mexicano usando una playera verde bandera con estampado estilo mexicano con figuras abstractas estilo mosaico">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/carousel/mexican-woman-categorie-3.webp" class="d-block w-100"
+                        alt="modelo mexicana usando una playera lila con estampado estilo mexicano, calaveras y flores que simulan un bordado">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <!-- Second Row: Categories-->
+        <!-- Desktop version--> 
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-5 my-4 position-relative">
+                <div class="category-image">
+                    <picture>
+                        <!-- Img for sm screens -->
+                        <a href="/html/womenCategory.html">
+                            <source media="(max-width: 808px)" srcset="/img/products-images/woman-with-hoodie-home-mobile.png">
+                        </a>
+
+                        <!-- Img for lg screens -->
+                        <a href="/html/womenCategory.html">
+                            <img src="/img/products-images/woman-with-hoodie-home.png" class="img-fluid woman-img-home" alt="Modelo mexicana usando una playera azul marino con estampado estilo mexicano, calaveras y colores llamativos.">
+                        </a>
+                    </picture>
+                   
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-5 my-4 position-relative">
+                <div class="category-image">
+                    <picture>
+                        <!-- Img for sm screens -->
+                        <a href="html/menCategory.html">
+                            <source media="(max-width: 808px)" srcset="/img/products-images/man-whit-hoodie-home-mobile.png">
+                        </a>
+
+                        <!-- Img for lg screens -->
+                        <a href="html/menCategory.html">
+                            <img src="/img/products-images/man-whit-hoodie-home.png" class="img-fluid woman-img-home" alt="Modelo mexicana usando una playera azul marino con estampado estilo mexicano, calaveras y colores llamativos.">
+                        </a>
+                    </picture>
+                   
+                </div>
+            </div>
+            <!--<div class="col-md-6 col-lg-5 my-4 position-relative">
+                <div class="category-image">
+                    <a href="/html/menCategory.html">   
+                        <picture>
+                        -- Img for sm screens --
+                        
+                            <source media="(max-width: 808px)" srcset="img/products-images/man-whit-hoodie-home-mobile.png">
+                        
+
+                        -- Img for lg screens --
+                    
+                            <img src="img/products-images/man-whit-hoodie-home.png" class="img-fluid man-img-home" alt="Modelo mexicano usando una playera verde botella con estampado estilo mexicano, calaveras y colores llamativos.">
+                        
+                        </picture>
+                    </a>
+
+                </div>
+            </div>-->
+        </div>
+
+    </main>
+
+
+    <!--Footer-->
+    <div id="footer"></div>
+    <!--El Script hace que Vite inyecte main.js-->
+    <script type="module" src="/src/js/main.js"></script>
+
+</body>
+
+</html>

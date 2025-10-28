@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+    <title id="page-title">Cargando Producto...</title> 
+    
+    <link href="https://fonts.cdnfonts.com/css/maiandra-gd" rel="stylesheet"> <!--Link de fuente Maiandra GD-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Reddit+Sans:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet"> <!--Fuente Reddit Sans-->
+            
+    <base id="__base" href="/" />
+    <script type="module">
+        // Dev: '/', Build/Preview: '/kooton-calli/'
+        document.getElementById('__base')?.setAttribute('href', import.meta.env.BASE_URL);
+    </script>
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <header class="text-center py-4 product-header" id="product-name">
+        <h1 class="product-title-header mb-0 mt-3">NOMBRE DEL PRODUCTO</h1> 
+    </header>
+
+    <main class="container py-5 product-container">
+        <div class="row gx-5 justify-content-center">
+            
+            <div class="col-md-5 d-flex flex-column justify-content-center order-md-1">
+                
+                <div class="product-info-card card p-4 mb-4">
+                    <h5 class="card-title text-center mb-3">Descripción</h5>
+                    <p class="card-text text-muted" id="product-description">
+                        Aquí va la descripción de un producto, puede incluir el color, material y una breve reseña del diseño y el artista.
+                    </p>
+                </div>
+                
+                <div class="product-info-card card p-4 mb-4">
+                    <h5 class="card-title text-center mb-3">Talla</h5>
+                    <select class="form-select text-center" id="size-select">
+                        <option selected disabled>Elige una talla</option>
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                    </select>
+                </div>
+                
+                <div class="d-flex justify-content-center mb-3">
+                    <h3 class="product-price text-success" id="product-price">$450.39 MXN</h3>
+                </div>
+                
+                <div class="d-grid gap-2">
+                    <button class="btn btn-dark btn-lg add-to-cart-btn" id="add-to-cart-btn">
+                        Añadir al carrito
+                    </button>
+                </div>
+            </div>
+
+            <div class="col-md-5 d-flex justify-content-center align-items-center order-md-2">
+                <div class="image-card card p-4">
+                    <img id="product-image" src="ruta/a/tu/imagen.png" class="img-fluid rounded-3" alt="Imagen del Suéter Ofrenda">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer"></div>
+    <script type="module" src="/src/js/main.js"></script>
+    <script type="module" src="/src/js/product.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+#carouselExampleFade{
+    margin-top: 75px;    
+}
+.img-link{
+  position: relative;
+
+}
+.category-image{
+    position: relative;
+}
+@media (min-width: 768px) {
+    .container, .container-md, .container-sm {
+        max-width: 1500px;
+    }
+}
+
+.category-image, .woman-img-home, .man-img-home {
+    display: block;
+    width: 100%;
+    max-width: 25rem;
+    margin-left: auto;
+    margin-right: auto;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-image a {
+  position: relative;
+  z-index: 10;
+  display: inline-block; /* asegura que el área clickeable sea solo la imagen */
+}
+
+.man-img-home, .woman-img-home{
+    border: 0.5rem solid #79774E;
+    border-radius: 2rem;
+}
+
+.man-img-home:hover, .woman-img-home:hover {
+    transform: translateY(-5px);
+    box-shadow: 10px 5px 5px grey;
+}
+
+.woman-img-home{
+    border: 0.5rem solid #F5CE85;
+}
+
+.man-img-home{
+    border: 0.5rem solid #79774E;
+}
+/*.second-column-home {
+  pointer-events: none;
+}*/
+
+.category-image a {
+  pointer-events: auto;
+}
